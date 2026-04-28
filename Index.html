@@ -1,1 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>AI Poster Tool</title>
 
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet"></script>
+
+<style>
+body {
+    background:#0b0b1a;
+    color:white;
+    text-align:center;
+    font-family:sans-serif;
+}
+canvas {
+    border:2px solid #333;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🔥 AI Poster Auto Layout</h2>
+
+<input type="file" id="imgs" multiple><br>
+<input type="text" id="code" placeholder="Mã: 1137"><br>
+<input type="text" id="price" placeholder="Giá: 35.000.000"><br>
+
+<button onclick="run()">Tạo Poster AI</button>
+
+<canvas id="cvs" width="1080" height="1920"></canvas>
+
+<script src="app.js"></script>
+
+</body>
+</html>
